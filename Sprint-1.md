@@ -27,7 +27,7 @@ when doing task estimation which take a pretty long time.
 - poor task split on my part that allowed some tasks to take 
 way more time than others instead of splitting them further.
 
-###Alexander Mueller
+### Alexander Mueller
 
 This sprint, I learned how to use figma to design screens for the app, and how to use the recycler view.
 Overall, I need to learn more about android layouts, as getting the layouts to look correct was not easy. I also need to learn more about testing, as I am not sure how to test fragments and layouts in isolated environments. I spent a good amount of time testing an espresso fragment tester that I could not get to work, so it was hard to test my work since it was just displaying data. 
