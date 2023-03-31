@@ -28,7 +28,7 @@ This week, I connected my front-end fragment to the firebase through the FsPostM
 
 ### Overall
 
-TODO
+Overall, the project is starting to take place with the a concrete notion of posts and sports implemented, as well as a visible schedule, the notion of user and the login using Firebase. The Database and offline mode are getting ready and their interface is taking shape.
 
 Cheers,
 
