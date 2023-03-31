@@ -6,11 +6,13 @@ In this sprint, I've developed the concept of a User, we can now store data rela
 
 ### Adam Mernissi Arifi
 
-TODO
+In this sprint , I implemented a new feature that allows us to choose locations within a radius   ,and the addition of a marker in this location which gives the possibility for the user to have an itinerary to this place.
+It is not yet connected to the database , for now its only some custom places .
+For my time estimate , I think Im getting closer to the estimate than before
 
 ### Aymane Lamyaghri
 
-TODO
+In this sprint, I implemented a new feature where we could see the schedule of next weeks and previous weeks,I also designed new fragment where I show detailed informations about a game and rate the players in it, it is though still not connected to the Data base,for my time estimate i think it was better than last sprint since i was close enough from the expected time.
 
 ### Mehdi Ziazi (Scrum Master)
 
