@@ -24,7 +24,7 @@ TODO
 
 ### Alexander Mueller
 
-TODO
+This week, I connected my front-end fragment to the firebase through the FsPostManager, and created a flow to create posts, which took a lot of time since android's examples for dialogs use deprecated code. Most of my time this week was spent resolving an issue with google-services.json, which prevented me from building the application. I also increased my test coverage.
 
 ### Overall
 
