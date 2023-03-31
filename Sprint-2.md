@@ -6,7 +6,7 @@ In this sprint, I've developed the concept of a User, we can now store data rela
 
 ## Mehdi Ziazi
 In this sprint I've implemented amore diversified interface to fetch data from the cache and provided ways of inserting/deleting multiple posts at once in addition to refactoring some code. Finally, i adapted the Room database to cache the users (dummy user for now).The database however cannot store the list of user participating in posts and therefore only the creator of the post is stored right now. Storing such a complex type would require type converters, which I partially began implementing in UserConverter but I would require another sprint for that.
-I go more in details in PR [#103] .
+I go more in details in PR [#103](https://github.com/cs306-versus/versus-app/pull/103) .
 
 ### Adam Mernissi Arifi
 
