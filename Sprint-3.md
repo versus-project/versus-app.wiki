@@ -2,7 +2,7 @@ Hamza Remmal
 
 
 Adam Mernissi Arifi (Scrum Master)
-In this sprint ,I have made 3 pull requests :the first one  I added more tests which increased the coverage significantly (76% to 85%).For the second one , I implemented a new feature that allows us to choose a random location instead of using the current user's location and see the closest fields to this location using a default radius  ,and the addition of a marker in this location which gives the possibility for the user to so that he sees where he has chosen the location.For the last one , I added a dummy location manager to connect the location to the database. For my time estimate , I think Im getting closer to the estimate than before .
+In this sprint ,I have made 3 pull requests :the first one  I added more tests which increased the coverage significantly (76% to 85%).For the second one , I implemented a new feature that allows us to choose a random location instead of using the current user's location and see the closest fields to this location using a default radius  ,and the addition of a marker in this location which gives the possibility for the user to so that he sees where he has chosen the location.For the last one , I added a dummy location manager to connect the location to the database, so that based on this, Abdessalam can implement it in the database . For my time estimate , I think Im getting closer to the estimate than before .
 
 Aymane Lamyaghri
 
