@@ -17,7 +17,7 @@ Alexander Mueller :
 
 
 Overall :
-Overall, the project is starting to take place with the implementation of a lot of new features. 
+Overall, we increased the global test coverage significantly and the project is starting to take place with the implementation of new features. 
 
 Cheers,
 
