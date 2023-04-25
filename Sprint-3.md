@@ -11,7 +11,7 @@ in this sprint, I have  connected the DataBase to the schedule Fragment in order
 
 
 Mehdi Ziazi :
-
+In this sprint, I designed type converters for complex types and documented my code from past sprints.
 
 Abdessalam Derouich :
 In this sprint, I made a single PR which added database support for chats and locations, the first one gives backend support for the messaging between users feature of the app, whilst the second one allows for addition of game pitches locations which goes hand in hand with Adam's work on the map feature. Lastly I added a rating class containing the formula for Elo Computation for users. Overall the workload for this sprint has been very adequate (my estimations were very similar to the time it actually took me if we include testing)
