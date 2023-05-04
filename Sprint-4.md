@@ -1,7 +1,7 @@
 Hamza Remmal :
 
 
-Adam Mernissi Arifi : In this sprint , I've implemented 3 major tasks : we can now see a path between our current position and the selected field by sending a JSON request to the Google Server ,also when we click on the location tab , we directly have the closest fields to our current position , and finally we can edit the default radius for the choose location option ( which shows the closest fields to a certain position ).
+Adam Mernissi Arifi : In this sprint , I've implemented 3 major tasks : we can now see a path between our current position and the selected field by sending a JSON request to the  Google Maps Directions API ,also when we click on the location tab , we directly have the closest fields to our current position , and finally we can edit the default radius for the choose location option ( which shows the closest fields to a certain position ).
 
 Aymane Lamyaghri (Scrum Master) : In this sprint, I added a fragment where we can see the top trending sports for the current Month , We can also see the number of games (posts) of the sport and see related posts by clicking on the image of the trending sport. I also  fixed some previous tests that were related to some problems with the CI and I  added some documentation and comments on previous classes and tests that I have written in previous Sprints.
 The Top Sports Fragment will be connected  to the DataBase in the next Sprint. Concerning my time estimates, I think I did pretty well since I did my tasks in  approximately two hours more than  what I had estimated before.
