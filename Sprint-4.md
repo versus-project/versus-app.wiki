@@ -8,7 +8,7 @@ The Top Sports Fragment will be connected  to the DataBase in the next Sprint. C
 
 Mehdi Ziazi : 
 
-Abdessalam Derouich : In this sprint, i added a fragment allowing the user to have a global view of his chats with other users, and an activity with the containing a specific chat with a user. My time estimates were very low compared to the time it took for me to get those tasks done but it is to be expected since it was my first time handling a UI task.
+Abdessalam Derouich : In this sprint, i added a fragment allowing the user to have a global view of his chats with other users, and connected it to an activity with the containing a specific chat with a user. My time estimates were very low compared to the time it took for me to get those tasks done but it is to be expected since it was my first time handling a UI task.
 
 Alexander Mueller : 
 
