@@ -11,7 +11,7 @@ Mehdi Ziazi : In this sprint, I modified older converters, implemented the user 
 
 Abdessalam Derouich : In this sprint, i added a fragment allowing the user to have a global view of his chats with other users, and connected it to an activity with the containing a specific chat with a user.The main takeaway from this sprint is that my time estimates were very low compared to the time it took for me to get those tasks done but it is to be expected since it was my first time handling a UI task.
 
-Alexander Mueller : 
+Alexander Mueller : In this sprint, I finished up overflow from last week, implementing the ability to join a game. It was harder than expected because there was a firebase bug that I didn't detect until it was ready to merge. Then, I worked on a screen to search for other users in order to add them as friends. This took a while because it was my first time writing code for firebase. 
 
 Overall : Overall, we increased the global test coverage  and implemented  many features in the sprint that will be connected  to the DataBase in the next Sprint to have a functional application.
 
