@@ -1,4 +1,5 @@
 Hamza Remmal :
+In this Sprint, I fixed the size problem of the previous implementation of the login UI where  the screen appeared to be not centered,I also introduced a new action  to check and identify the branches that are not active in the repository.
 
 
 Adam Mernissi Arifi : In this sprint , I've implemented 3 major tasks : we can now see a path between our current position and the selected field by sending a JSON request to the  Google Maps Directions API ,also when we click on the location tab , we directly have the closest fields to our current position , and finally we can edit the default radius for the choose location option ( which shows the closest fields to a certain position ).
