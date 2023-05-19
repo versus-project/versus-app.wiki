@@ -9,6 +9,7 @@ Concerning my time estimation for the tasks, I think I managed to end the tasks 
 Aymane Lamyaghri : In this sprint, I implemented a Sports Equipments Fragment where the users have the ability  to sell/Rent sports equipments, I also added the ability to filter those posts based on the keywords in the description and in the title of the post. I added a new fragment  that shows the contact informations of  the owner of the post  if another user is interested, I also fixed  a bug related to the displayed dates in the schedule. Concerning my time estimation for the tasks, I think I did pretty good since I correctly estimated the tasks, but I overall took  many tasks for this sprint in order  to make the app ready for the end of the semester.
 
 Mehdi Ziazi 
+In this sprint, I implemented a weather api client that fetches the weather and displays it for each scheduled game of the user. For this purpose, I had to implement a weather api using retrofit and multiple parsers to match the implementation of the schedule. I also had to create classes that represent the json fetched data and an enum that maps to icons. This was by far my favorite task since I learned to work with web API's correctly.
 
 Abdessalam Derouich In this sprint, I reworked the UI for the fragment where a user can see the list of people to chat with, and the layout of the messages screen. I also did some prep work for next sprint by adding views 
 
