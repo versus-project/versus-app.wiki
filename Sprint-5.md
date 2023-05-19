@@ -11,7 +11,7 @@ Aymane Lamyaghri : In this sprint, I implemented a Sports Equipments Fragment wh
 Mehdi Ziazi :
 In this sprint, I implemented a weather api client that fetches the weather and displays it for each scheduled game of the user. For this purpose, I had to implement a weather api using retrofit and multiple parsers to match the implementation of the schedule. I also had to create classes that represent the json fetched data and an enum that maps to icons. This was by far my favorite task since I learned to work with web API's correctly.
 
-Abdessalam Derouich In this sprint, I reworked the UI for the fragment where a user can see the list of people to chat with, and the layout of the messages screen. I also did some prep work for next sprint by adding views 
+Abdessalam Derouich In this sprint, I reworked the UI for the fragment where a user can see the list of people to chat with, and the layout of the messages screen. I also did some prep work for next sprint by adding the necessary UI infrastructure to show profile pictures of senders and other info on a sent message like the time when the message was sent. Overall my estimations for this week were better than last week even though they were off by about an hour on each task, but i think that the UI is getting closer to it's final shape for the last sprint
 
 Alexander Mueller : Created the edit post screen, which allows the owner of a post to change details of the post. Also added many quality of life updates, such as posts being sorted by date, being able to leave posts, and owners being able to kick players from their post. 
 
