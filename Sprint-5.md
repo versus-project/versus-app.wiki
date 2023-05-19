@@ -10,7 +10,7 @@ Aymane Lamyaghri : In this sprint, I implemented a Sports Equipments Fragment wh
 
 Mehdi Ziazi 
 
-Abdessalam Derouich 
+Abdessalam Derouich In this sprint, I reworked the UI for the fragment where a user can see the list of people to chat with, and the layout of the messages screen. I also did some prep work for next sprint by adding views 
 
 Alexander Mueller : Created the edit post screen, which allows the owner of a post to change details of the post. Also added many quality of life updates, such as posts being sorted by date, being able to leave posts, and owners being able to kick players from their post. 
 
