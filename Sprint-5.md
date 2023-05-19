@@ -10,7 +10,7 @@ Mehdi Ziazi
 
 Abdessalam Derouich 
 
-Alexander Mueller : 
+Alexander Mueller : Created the edit post screen, which allows the owner of a post to change details of the post. Also added many quality of life updates, such as posts being sorted by date, being able to leave posts, and owners being able to kick players from their post. 
 
 Overall 
 
