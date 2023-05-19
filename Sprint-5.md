@@ -1,4 +1,5 @@
-Hamza Remmal 
+Hamza Remmal :
+In this sprint, I've worked on the UI part of the authentication. Feedback revealed some confusion between signin and creating an account. This issue was addressed too by changing a bit how the UI looks and its text. I've also designed the logo of Versus. I've tried to add a new splash screen, but I couldn't fix a issue with it (The app keeps crashing when it launches :-(, I've abandoned the idea). The app is shaping, with all its features completed. I'm will continue fixing issues and adding some missing "features", like a view when the password is not correct or the account is missing. We should also sanitize our database. But that is the work for the last sprint ;-)
 
 Adam Mernissi Arifi : 
 
