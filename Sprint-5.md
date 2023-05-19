@@ -3,7 +3,7 @@ In this sprint, I've worked on the UI part of the authentication. Feedback revea
 
 Adam Mernissi Arifi : 
 This sprint , I've implement  the feature that allow us to choose a location when creating a post of a game.I also implemented a search bar for the location fragment so that we can choose  a location just by using the   the search bar .The tests were hard to write , but I managed to do it .
-Concerning my time estimation for the tasks, I think I managed to end the tasks on time, but the testing part took more time than supposed .
+Concerning my time estimation for the tasks, I think I managed to end the tasks on time, but the testing part took more time than supposed . increased significantly the total coverage by 4 %(from 72% to 76 %) (even though my diff coverage is lower than the total coverage ? which for me is not logical, and I still don't understand how it is computed ) .
 
 
 Aymane Lamyaghri : In this sprint, I implemented a Sports Equipments Fragment where the users have the ability  to sell/Rent sports equipments, I also added the ability to filter those posts based on the keywords in the description and in the title of the post. I added a new fragment  that shows the contact informations of  the owner of the post  if another user is interested, I also fixed  a bug related to the displayed dates in the schedule. Concerning my time estimation for the tasks, I think I did pretty good since I correctly estimated the tasks, but I overall took  many tasks for this sprint in order  to make the app ready for the end of the semester.
