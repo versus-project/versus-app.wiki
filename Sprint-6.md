@@ -4,7 +4,9 @@ Adam Mernissi Arifi : This sprint , I've designed a better UI design for the dia
 
 Aymane Lamyaghri : 
 
-Mehdi Ziazi : 
+Mehdi Ziazi : In this Sprint, I made the weather api robust to errors and linked the posts cache to the app for the offline mode requirement.
+
+
 
 Abdessalam Derouich :
 
