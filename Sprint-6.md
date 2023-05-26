@@ -8,7 +8,7 @@ Mehdi Ziazi : In this Sprint, I made the weather api robust to errors and linked
 
 
 
-Abdessalam Derouich :
+Abdessalam Derouich : In this last sprint i connected all the work that was done in previous sprints to the database, this resulted in a low coverage since many tests were not designed for the connected version of the app, but the dev team made sure to remedy to that. I also fixed the user search fragment of the app and made the chat app more realistic. since this was the last sprint and many fixes needed to be made I didn't bother to count the hours i spent in the sprint that by far exceeded my estimation (for 2 weeks, so Imagine 1).
 
 Alexander Mueller : 
 
