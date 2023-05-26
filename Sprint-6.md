@@ -2,7 +2,7 @@ Hamza Remmal :
 
 Adam Mernissi Arifi : This sprint , I've designed a better UI design for the dialog boxes for creating a post and for the different features of location(there's a picture in a comment in the pull request).I also managed to make the location features easier to understand and more intuitive .Overall, I think I did well and worked way more than 1 week workload.
 
-Aymane Lamyaghri : 
+Aymane Lamyaghri : For this sprint, I designed and implemented the User Interface for the profil fragment, I also designed and added the User Interface of the search fragment where   I designed the posts in the app, I also connected the DataBase to some features that we had and deleted the hardcoded values that we had previously.Concerning my time estimate ,  my estimations were close enough to the real time I spent on each task.
 
 Mehdi Ziazi : In this Sprint, I made the weather api robust to errors and linked the posts cache to the app for the offline mode requirement.
 
